@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://annasurikova1903-jpg.github.io/resources-wbtdpc/sitemap.xml
